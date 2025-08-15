@@ -7,7 +7,7 @@ const ProductList = ({ products, onEdit, onDelete, onIncrement, onDecrement }) =
       {products.map((product) => (
         <li
           key={product.id}
-          className="flex justify-between items-center border-b py-2"
+          className="flex justify-between items-center border-b py-3"
         >
           <div>
             <strong>{product.productName}</strong> - Quantity:{" "}

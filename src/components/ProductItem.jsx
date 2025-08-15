@@ -2,7 +2,7 @@ import React from "react";
 
 const ProductItem = ({ ProductObject, onIncrement, onDecrement }) => {
   return (
-    <div className="flex justify-between items-center border p-3 rounded mb-2">
+    <div className="flex justify-between items-center border p-3 rounded mb-3">
       <div>
         <strong>{ProductObject.name}</strong> (Qty: {ProductObject.quantity})
       </div>
